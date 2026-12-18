@@ -1,5 +1,6 @@
 name: Build PrisonMine PreStarter
 on:
+  pull_request:
   workflow_dispatch:
   push:
     branches: [main, master]
